@@ -24,3 +24,8 @@ Day 3: Model comparison (5-fold cross-validation)
 |---|---|---|
 | Logistic regression | 97.8% | 96.5% |
 | Random forest | 96.3% | 95.9% |
+
+Day 4: What the model uses
+![Top 10 features](feature_importance.png)
+![Confusion matrix](confusion_matrix.png)
+
